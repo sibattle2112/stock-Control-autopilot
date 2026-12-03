@@ -1,213 +1,163 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Premium stock-control improvement, on-site implementation and ongoing materials-management support for UK manufacturers, engineering firms, warehouses and distributors.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://stock-control-autopilot.onrender.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Stock Control Autopilot">
-  <meta property="og:title" content="Stock Control Autopilot | Stock Control Consultancy & Implementation">
-  <meta property="og:description" content="On-site stock-control reviews, implementation, ERP/SAP process consultancy and ongoing materials-management support for UK businesses.">
-  <meta property="og:url" content="https://stock-control-autopilot.onrender.com/">
-  <meta name="twitter:card" content="summary">
-  <title>Stock Control Autopilot | Stock Control Consultancy & Implementation UK</title>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Stock Control Autopilot",
-    "url": "https://stock-control-autopilot.onrender.com/",
-    "description": "Stock-control consultancy, on-site implementation and ongoing materials-management support for UK businesses.",
-    "areaServed": "United Kingdom",
-    "serviceType": [
-      "On-site stock control assessments",
-      "Stock control implementation",
-      "Inventory and materials management",
-      "ERP and SAP process consultancy",
-      "Ongoing operational support"
-    ]
-  }
-  </script>
-  <style>
-    :root{--navy:#10253d;--blue:#1769aa;--cyan:#42c5d8;--ink:#172536;--muted:#5e6d7d;--pale:#eef5fa;--line:#dce6ee;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-    a{color:inherit} .wrap{width:min(1100px,92%);margin:auto}
-    header{background:var(--navy);color:white;padding:18px 0}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:.2px;font-size:1.08rem}.brand span{color:var(--cyan)}
-    nav a{color:#e8f2fa;text-decoration:none;margin-left:22px;font-size:.94rem}
-    .hero{background:linear-gradient(125deg,#10253d 0%,#174c75 70%,#1769aa 100%);color:white;padding:82px 0 76px}
-    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700;color:#8fe7ef}
-    h1{font-size:clamp(2.35rem,6vw,4.3rem);line-height:1.05;max-width:800px;margin:15px 0 22px;letter-spacing:-1.5px}
-    .hero p{font-size:1.15rem;color:#e4eff7;max-width:690px}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
-    .btn{display:inline-block;text-decoration:none;padding:13px 20px;border-radius:7px;font-weight:700;background:var(--cyan);color:#08243a}
-    .btn.alt{background:transparent;border:1px solid #9fc7df;color:white}
-    section{padding:66px 0} h2{font-size:clamp(1.8rem,4vw,2.55rem);line-height:1.15;margin:0 0 15px;color:var(--navy)}
-    .lead{font-size:1.08rem;color:var(--muted);max-width:760px;margin:0 0 30px}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{border:1px solid var(--line);border-radius:12px;padding:24px;background:white}
-    .card h3{color:var(--navy);margin:8px 0}.num{font-weight:800;color:var(--blue);font-size:.82rem;letter-spacing:1px;text-transform:uppercase}
-    .price{font-size:1.7rem;font-weight:800;color:var(--blue);margin:14px 0 4px}.small{font-size:.88rem;color:var(--muted)}
-    .pale{background:var(--pale)} .two{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
-    ul{padding-left:20px} li{margin:8px 0}.panel{background:var(--navy);color:white;border-radius:14px;padding:28px}
-    .panel h3{font-size:1.35rem;margin-top:0}.panel p{color:#dce9f3}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:4px solid var(--cyan);padding:18px 4px}
-    .contact{background:var(--navy);color:white;text-align:center}.contact h2{color:white}.contact p{color:#dce9f3;max-width:680px;margin:0 auto 24px}
-    footer{background:#0a1929;color:#c2d0dc;padding:22px 0;font-size:.85rem}
-    .contact .lead{color:#dce9f3;margin:0 auto 28px}
-    .contact-form{max-width:720px;margin:30px auto 0;text-align:left;background:#fff;color:var(--ink);padding:28px;border-radius:14px;box-shadow:0 18px 45px rgba(0,0,0,.18)}
-    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .field{margin-bottom:16px}.field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px;color:var(--navy)}
-    .field input,.field select,.field textarea{width:100%;font:inherit;padding:12px 13px;border:1px solid #cbd8e3;border-radius:7px;background:#fff;color:var(--ink)}
-    .field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(66,197,216,.25);border-color:var(--blue)}
-    .field textarea{min-height:125px;resize:vertical}
-    .contact-form .btn{border:0;cursor:pointer;font:inherit;font-weight:700;padding:14px 22px}
-    .form-note{font-size:.84rem;color:var(--muted);margin:12px 0 0!important}
-    #form-status{margin:16px 0 0!important;font-weight:700;min-height:1.5em;color:#000!important}
-    @media(max-width:760px){nav{display:none}.grid,.steps,.two,.form-grid{grid-template-columns:1fr}.hero{padding:62px 0}.card{padding:21px}section{padding:52px 0}.contact-form{padding:20px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081522">
+<meta name="description" content="Independent stock control audits and inventory improvement for UK engineering, manufacturing and industrial businesses. Review stock accuracy, SAP and ERP data, replenishment, stores procedures and stock security.">
+<link rel="canonical" href="https://stock-control-autopilot.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stock Control Autopilot">
+<meta property="og:title" content="Stock Control Autopilot | Inventory Control & Improvement">
+<meta property="og:description" content="Find the gaps. Tighten control. Make inventory work harder. Independent stock control reviews for UK industry.">
+<meta property="og:url" content="https://stock-control-autopilot.onrender.com/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Stock Control Autopilot | Inventory Control & Improvement UK</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stock Control Autopilot","url":"https://stock-control-autopilot.onrender.com/","description":"Independent stock control audits and inventory improvement for UK engineering, manufacturing and industrial businesses.","areaServed":{"@type":"Country","name":"United Kingdom"},"serviceType":["Stock control audits","Inventory accuracy reviews","Stores security and accountability reviews","ERP and SAP data and process reviews","Inventory replenishment reviews"]}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#081522;--bg2:#0d1e2e;--panel:#10263a;--panel2:#132e43;--line:rgba(190,216,235,.14);--text:#f3f7fb;--muted:#a9bac9;--blue:#43b8e8;--cyan:#75e0d2;--amber:#ffbd69;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,21,34,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:850;letter-spacing:.055em;font-size:.92rem}.brand-mark{width:37px;height:37px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,var(--blue),var(--cyan));color:#071522;font-weight:950;font-size:1.05rem}.brand small{display:block;color:var(--muted);font-size:.62rem;letter-spacing:.19em;font-weight:700;margin-top:-3px}nav{display:flex;align-items:center;gap:25px}nav a{text-decoration:none;color:#c1cfda;font-size:.88rem;font-weight:650}nav a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;border-radius:8px;padding:12px 18px;background:var(--cyan);color:#071522;border:1px solid transparent;transition:.2s}.nav-cta{font-size:.85rem;padding:10px 15px}.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn.secondary{background:transparent;border-color:rgba(255,255,255,.3);color:white}
+.hero{position:relative;overflow:hidden;padding:92px 0 80px;background:radial-gradient(ellipse at 82% 25%,rgba(42,139,183,.25),transparent 36%),linear-gradient(120deg,#091725 5%,#0c2438 58%,#10334a 100%)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,transparent,black)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:.75rem;letter-spacing:.17em;text-transform:uppercase;font-weight:850}.eyebrow:before{content:"";width:25px;height:2px;background:var(--cyan)}h1{font-size:clamp(2.65rem,5.6vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:22px 0 24px;max-width:740px}h1 span{color:var(--cyan)}.hero-copy{font-size:1.14rem;color:#c2d0dc;max-width:650px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:31px 0 28px}.proof{display:flex;gap:24px;flex-wrap:wrap;color:#aebdca;font-size:.82rem}.proof span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:8px}
+.visual{position:relative;min-height:420px;border:1px solid rgba(160,211,232,.2);border-radius:19px;padding:22px;background:linear-gradient(155deg,rgba(22,54,77,.96),rgba(9,25,39,.96));box-shadow:0 28px 80px rgba(0,0,0,.3)}.visual-top{display:flex;justify-content:space-between;align-items:center;color:#b9cad7;font-size:.75rem}.live-dot{color:var(--cyan);font-weight:800}.live-dot:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);margin-right:8px;box-shadow:0 0 12px var(--cyan)}.visual h3{font-size:1.05rem;margin:24px 0 5px}.visual-sub{color:#9db1c1;font-size:.78rem}.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:19px 0}.metric{background:rgba(255,255,255,.045);border:1px solid var(--line);padding:15px;border-radius:10px}.metric label{display:block;color:#9fb1c0;font-size:.7rem}.metric strong{display:block;font-size:1.55rem;letter-spacing:-.04em;margin-top:2px}.metric em{font-style:normal;color:var(--cyan);font-size:.7rem}.bars{padding:15px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:10px}.bars-head{display:flex;justify-content:space-between;font-size:.75rem;color:#c0cfda;margin-bottom:12px}.bar-row{display:grid;grid-template-columns:85px 1fr 32px;align-items:center;gap:10px;margin:10px 0;font-size:.68rem;color:#a9bac9}.track{height:7px;border-radius:10px;background:#263c4d;overflow:hidden}.fill{height:100%;border-radius:10px;background:linear-gradient(90deg,var(--blue),var(--cyan))}.visual-foot{display:flex;gap:9px;align-items:center;color:#9fb1c0;font-size:.7rem;margin-top:15px}.visual-foot b{color:var(--cyan)}
+section{padding:82px 0}.section-head{max-width:760px;margin-bottom:35px}.kicker{color:var(--blue);font-weight:850;font-size:.73rem;letter-spacing:.16em;text-transform:uppercase}h2{font-size:clamp(2rem,4vw,3.15rem);line-height:1.1;letter-spacing:-.045em;margin:12px 0 16px}h2 span{color:var(--cyan)}.lead{color:var(--muted);font-size:1.04rem;margin:0;max-width:760px}.problem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.problem{padding:22px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}.problem .symbol{width:39px;height:39px;display:grid;place-items:center;border-radius:10px;background:rgba(67,184,232,.12);color:var(--cyan);font-weight:900;font-size:1.15rem}.problem h3{font-size:1rem;margin:15px 0 7px}.problem p{font-size:.87rem;color:var(--muted);margin:0}
+.soft{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{position:relative;padding:26px;border:1px solid var(--line);border-radius:14px;background:#10263a;min-height:260px}.service .index{color:var(--cyan);font-size:.72rem;letter-spacing:.15em;font-weight:850}.service h3{font-size:1.18rem;margin:12px 0 9px}.service p{color:var(--muted);font-size:.9rem;margin:0 0 14px}.service ul{margin:0;padding-left:18px;color:#c6d2dc;font-size:.83rem}.service li{margin:5px 0}.service:hover{border-color:rgba(117,224,210,.5);transform:translateY(-3px);transition:.2s}
+.audit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.audit-list{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}.audit-item{padding:14px;border:1px solid var(--line);border-radius:9px;color:#d2dde6;font-size:.86rem;background:rgba(255,255,255,.025)}.audit-item:before{content:"↗";color:var(--cyan);font-weight:900;margin-right:9px}.callout{padding:30px;border-radius:16px;background:linear-gradient(145deg,#12334b,#0e2539);border:1px solid rgba(117,224,210,.23)}.callout h3{font-size:1.45rem;margin:0 0 12px}.callout p{color:#b8c8d5}.callout .note{border-top:1px solid var(--line);padding-top:17px;margin-top:20px;color:#d9e5ec;font-size:.84rem}
+.systems{display:grid;grid-template-columns:.92fr 1.08fr;gap:44px;align-items:center}.system-points{display:grid;gap:12px}.system-point{display:flex;gap:15px;padding:17px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.025)}.system-point .tick{color:var(--cyan);font-weight:900;font-size:1.1rem}.system-point strong{display:block;font-size:.93rem}.system-point small{display:block;color:var(--muted);font-size:.81rem;margin-top:3px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}.step{border-top:2px solid var(--blue);padding:21px 5px 0;counter-increment:step}.step:before{content:"0" counter(step);color:var(--cyan);font-size:.78rem;letter-spacing:.15em;font-weight:900}.step h3{margin:9px 0 7px}.step p{margin:0;color:var(--muted);font-size:.9rem}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price-card{padding:26px;border:1px solid var(--line);border-radius:14px;background:#10263a}.price-card.featured{border-color:var(--cyan);box-shadow:0 0 0 1px rgba(117,224,210,.14)}.price-card .tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;color:var(--cyan);font-weight:900}.price-card h3{margin:12px 0 8px}.price-card p{color:var(--muted);font-size:.88rem;min-height:86px}.price{font-size:2rem;font-weight:900;letter-spacing:-.04em}.price small{font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:0}.fineprint{color:var(--muted);font-size:.8rem;margin-top:20px}
+.contact{background:radial-gradient(ellipse at 50% 0,rgba(42,139,183,.18),transparent 50%),#0b1c2b;border-top:1px solid var(--line)}.contact-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}.contact-copy p{color:var(--muted)}.contact-points{display:grid;gap:9px;margin-top:24px;color:#cbd7e0;font-size:.88rem}.contact-points span:before{content:"✓";color:var(--cyan);margin-right:10px;font-weight:900}.contact-form{background:#f7fafc;color:#142638;border-radius:15px;padding:27px;box-shadow:0 24px 70px rgba(0,0,0,.23)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-bottom:14px}.field label{display:block;font-size:.8rem;font-weight:800;color:#1a344a;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.9rem;padding:12px 13px;border:1px solid #d2dce4;border-radius:7px;background:white;color:#142638}.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(30,153,192,.16);border-color:#249ac1}.field textarea{min-height:112px;resize:vertical}.contact-form .btn{border:0;cursor:pointer;font:inherit;font-weight:850;padding:13px 21px}.form-note{font-size:.75rem;color:#607283;margin:12px 0 0}.form-status{font-size:.84rem;color:#142638;font-weight:750;min-height:1.4em;margin:12px 0 0}footer{padding:25px 0;background:#06111c;border-top:1px solid var(--line);color:#8498a8;font-size:.8rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row strong{color:#d8e3eb}
+@media(max-width:900px){nav{gap:14px}nav a{font-size:.78rem}.hero-grid,.audit,.systems,.contact-layout{grid-template-columns:1fr}.visual{max-width:620px}.problem-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:67px}nav{display:none}.nav-cta{padding:9px 12px;font-size:.78rem}.hero{padding:65px 0 55px}.hero-grid{gap:35px}h1{font-size:clamp(2.55rem,13vw,4rem)}.visual{min-height:0;padding:17px}.problem-grid,.service-grid,.steps,.pricing-grid,.audit-list,.form-grid{grid-template-columns:1fr}.problem{padding:18px}.service{min-height:0}.price-card p{min-height:0}section{padding:62px 0}.contact-form{padding:20px}.proof{gap:11px;display:grid}.footer-row{display:block}.footer-row span{display:block;margin-top:7px}}
+</style>
 </head>
 <body>
 <header>
-  <div class="wrap nav">
-    <div class="brand">STOCK CONTROL <span>AUTOPILOT</span></div>
-    <nav><a href="#problem">The challenge</a><a href="#services">Services & pricing</a><a href="#systems">Systems expertise</a><a href="#approach">Our process</a><a href="#contact">Book a consultation</a></nav>
-  </div>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Stock Control Autopilot home"><span class="brand-mark">SC</span><span>STOCK CONTROL<small>AUTOPILOT</small></span></a>
+  <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#audit">What we review</a><a href="#systems">SAP & ERP</a><a href="#approach">Our approach</a><a href="#pricing">Pricing</a></nav>
+  <a class="nav-cta" href="#contact">Discuss your operation ↗</a>
+ </div>
 </header>
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Stock control consultancy · On-site implementation · UK-wide</div>
-      <h1>Take control of stock. Protect cash. Keep production moving.</h1>
-      <p>We help manufacturers, engineering businesses, warehouses and distributors find weaknesses in stock processes, put practical controls in place and improve visibility across stores and operations.</p>
-      <div class="actions">
-        <a class="btn" href="#services">Explore services & pricing</a>
-        <a class="btn alt" href="#contact">Arrange an initial discussion</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="problem">
-    <div class="wrap two">
-      <div>
-        <h2>When materials leave stores, the records need to keep up.</h2>
-        <p class="lead">In a busy workshop, engineers and fabricators need materials quickly so they can get on with the job. If items are taken from stores but the movement isn't recorded, the stock system can stop reflecting what's really on the shelf.</p>
-        <ul>
-          <li>Stock records that don't match the physical stock.</li>
-          <li>Unnecessary orders because existing materials can't be found.</li>
-          <li>Shortages discovered just when a job needs to move.</li>
-          <li>Time wasted searching, checking and chasing components.</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>A practical approach — not complicated bureaucracy.</h3>
-        <p>The aim is to make it easy to record what comes in, what goes out and what needs reordering, with procedures that suit the way the business actually works.</p>
-        <p><strong>Better visibility. Clearer records. Fewer surprises.</strong></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="pale" id="services">
-    <div class="wrap">
-      <h2>Professional support, priced for business impact</h2>
-      <p class="lead">We work with you on-site and around your operation. These are starting prices; every implementation is scoped and agreed in writing before work begins.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="num">01 · Diagnose</div>
-          <h3>On-site Stock Control Assessment</h3>
-          <p>A structured visit to review stores, stock accuracy, goods-in, issuing, replenishment and current procedures. Includes a findings summary and prioritised action plan.</p>
-          <div class="price">From £350</div><div class="small">Travel outside the agreed service area quoted separately.</div>
-        </article>
-        <article class="card">
-          <div class="num">02 · Implement</div>
-          <h3>Stock Control Implementation</h3>
-          <p>Practical support to design and introduce agreed stock processes, controls, records, reporting and staff procedures.</p>
-          <div class="price">From £1,500</div><div class="small">Larger or multi-site projects typically from £3,000, subject to scope.</div>
-        </article>
-        <article class="card">
-          <div class="num">03 · Retain control</div>
-          <h3>Ongoing Business Support</h3>
-          <p>Scheduled reviews, performance checks, improvement actions and continued operational support to help keep the process working.</p>
-          <div class="price">From £299/month</div><div class="small">Enhanced support from £499/month. Final package depends on requirements.</div>
-        </article>
-      </div>
-      <p class="small" style="margin-top:18px">ERP/SAP consultancy, data migration, software configuration, integrations, bespoke development and specialist third-party work are separately scoped and quoted. We confirm technical feasibility before promising any integration or system change.</p>
-    </div>
-  </section>
-
-  <section class="pale" id="systems">
-    <div class="wrap two">
-      <div>
-        <h2>Experience with the systems businesses already rely on</h2>
-        <p class="lead">Many operations already use established ERP and stock platforms. Our first step is to understand your current setup, not assume you need to replace it.</p>
-        <ul>
-          <li>Review existing stock and materials-management processes.</li>
-          <li>Discuss ERP environments, including SAP, where relevant.</li>
-          <li>Identify practical process improvements and reporting gaps.</li>
-          <li>Assess whether a proposed connection or integration is technically viable before it is quoted.</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Work with your existing operation</h3>
-        <p>Our approach is to improve control around the systems, people and processes you already have. Replacing an ERP platform is not the default recommendation.</p>
-        <p><strong>Any SAP/ERP integration is subject to access, compatibility, security and a separate technical scope.</strong></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="approach">
-    <div class="wrap">
-      <h2>A clear process. Properly scoped work.</h2>
-      <p class="lead">We visit your site, understand the operation and agree the work before implementation starts. No vague promises and no surprise project costs.</p>
-      <div class="steps">
-        <div class="step"><div class="num">Step 1</div><h3>Assess on-site</h3><p>Walk the process with your team and understand the stock, systems and operational constraints.</p></div>
-        <div class="step"><div class="num">Step 2</div><h3>Scope the solution</h3><p>Agree priorities, deliverables, responsibilities, timescales and a project quotation.</p></div>
-        <div class="step"><div class="num">Step 3</div><h3>Implement & support</h3><p>Introduce agreed improvements, train relevant staff and provide ongoing support where required.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2>Arrange a business consultation</h2>
-      <p>Tell us about your operation, the systems you use and the stock-control challenges you want to solve. We will arrange an initial discussion and, where appropriate, an on-site assessment.</p>
-      <p class="lead">For larger operations, ERP/SAP environments and multi-site requirements, include as much non-confidential detail as you can.</p>
-      <form class="contact-form" id="enquiry-form" action="https://formsubmit.co/stockcontrolautopilot@gmail.com" method="POST">
-        <input type="hidden" name="_next" value="https://stock-control-autopilot.onrender.com/thanks.html">
-        <input type="hidden" name="_subject" value="New Stock Control Autopilot website enquiry">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-        <div class="form-grid">
-          <div class="field"><label for="customer-name">Your name *</label><input id="customer-name" name="name" type="text" autocomplete="name" required placeholder="Your name"></div>
-          <div class="field"><label for="company">Company *</label><input id="company" name="company" type="text" autocomplete="organization" required placeholder="Business name"></div>
-          <div class="field"><label for="customer-email">Email address *</label><input id="customer-email" name="email" type="email" autocomplete="email" required placeholder="you@company.co.uk"></div>
-          <div class="field"><label for="phone">Phone number (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Best contact number"></div>
-        </div>
-        <div class="field">
-          <label for="help-type">What would you like help with? *</label>
-          <select id="help-type" name="help_needed" required>
-            <option value="">Please choose</option>
-            <option>On-site Stock Control Assessment</option>
-            <option>Stock Control Implementation</option>
-            <option>Ongoing Business Support</option>
-            <option>ERP / SAP process review</option>
-            <option>Integration or multi-site project</option>
-            <option>Not sure yet — I'd like to discuss it</option>
-          </select>
-        </div>
-        <div class="field"><label for="message">Tell us a little about your stock-control challenges *</label><textarea id="message" name="message" required placeholder="For example: stock records don't match what's on the shelves, materials are difficult to locate, or reordering is a problem."></textarea></div>
-        <button class="btn" id="send-enquiry" type="submit">Send enquiry</button>
-        <p class="form-note">Your details will only be used to respond to this enquiry. Please don't include confidential business information.</p>
-        <p id="form-status" role="status" aria-live="polite"></p>
-      </form>
-      <p style="margin-top:25px"><strong>Stock Control Autopilot</strong><br>Less waste. Better visibility. Greater control.</p>
-    </div>
-  </section>
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Independent inventory improvement · UK-wide</div>
+   <h1>Know what you have. Control what moves. <span>Protect your operation.</span></h1>
+   <p class="hero-copy">Practical stock control audits for engineering, manufacturing and industrial businesses. We examine the records, replenishment settings and stores procedures behind your inventory—then give you a clear, prioritised plan to improve them.</p>
+   <div class="hero-actions"><a class="btn" href="#contact">Arrange an initial discussion ↗</a><a class="btn secondary" href="#services">Explore our services</a></div>
+   <div class="proof"><span>Independent, practical reviews</span><span>Built around your existing systems</span><span>Clear scope and deliverables</span></div>
+  </div>
+  <div class="visual" aria-label="Illustrative inventory performance dashboard">
+   <div class="visual-top"><span>INVENTORY CONTROL OVERVIEW</span><span class="live-dot">REVIEW AREAS</span></div>
+   <h3>Visibility starts with reliable information.</h3><div class="visual-sub">Illustrative view of the measures we assess—not live client data.</div>
+   <div class="metric-grid">
+    <div class="metric"><label>Stock accuracy</label><strong>01</strong><em>Physical vs system</em></div>
+    <div class="metric"><label>Replenishment</label><strong>02</strong><em>Min / max / lead time</em></div>
+    <div class="metric"><label>Stores control</label><strong>03</strong><em>Issues and returns</em></div>
+    <div class="metric"><label>Critical spares</label><strong>04</strong><em>Availability and risk</em></div>
+   </div>
+   <div class="bars"><div class="bars-head"><strong>CORE REVIEW AREAS</strong><span>CONTROL FRAMEWORK</span></div>
+    <div class="bar-row"><span>Data quality</span><div class="track"><div class="fill" style="width:92%"></div></div><b>01</b></div>
+    <div class="bar-row"><span>Stock movement</span><div class="track"><div class="fill" style="width:82%"></div></div><b>02</b></div>
+    <div class="bar-row"><span>Reorder settings</span><div class="track"><div class="fill" style="width:76%"></div></div><b>03</b></div>
+    <div class="bar-row"><span>Accountability</span><div class="track"><div class="fill" style="width:88%"></div></div><b>04</b></div>
+   </div>
+   <div class="visual-foot"><b>→</b> Identify control gaps. Prioritise practical improvements.</div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">The operational reality</div><h2>Small gaps in control can create <span>expensive problems.</span></h2><p class="lead">A stock system can look tidy on screen while the day-to-day process tells a different story. We look at how inventory is recorded, accessed, replenished and managed in practice.</p></div>
+  <div class="problem-grid">
+   <article class="problem"><div class="symbol">↔</div><h3>Records don't match reality</h3><p>System quantities and physical stock drift apart, making planning and purchasing less reliable.</p></article>
+   <article class="problem"><div class="symbol">⌁</div><h3>Unrecorded withdrawals</h3><p>Parts leave stores without a formal issue, return or traceable transaction.</p></article>
+   <article class="problem"><div class="symbol">!</div><h3>Critical spares at risk</h3><p>Reorder points, safety stock or supplier lead times may not reflect operational needs.</p></article>
+   <article class="problem"><div class="symbol">£</div><h3>Cash tied up unnecessarily</h3><p>Obsolete, duplicate or excess inventory can hide in large material lists.</p></article>
+  </div>
+ </div>
+</section>
+<section class="soft" id="services">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">What we do</div><h2>Better control from the <span>stores floor to the system.</span></h2><p class="lead">A focused review first. Then an agreed improvement plan, with implementation support where the scope and technical requirements are clear.</p></div>
+  <div class="service-grid">
+   <article class="service"><div class="index">01 / ASSESS</div><h3>Stock Control Audit</h3><p>A structured review of inventory accuracy and the processes that keep stock information dependable.</p><ul><li>Physical-to-system checks</li><li>Goods-in, issue and return procedures</li><li>Discrepancy and adjustment patterns</li><li>Prioritised findings report</li></ul></article>
+   <article class="service"><div class="index">02 / OPTIMISE</div><h3>Inventory Data & Replenishment</h3><p>Review the material information and settings that influence availability, purchasing and working capital.</p><ul><li>Material codes and descriptions</li><li>Reorder points and safety stock</li><li>Lead times and criticality</li><li>Obsolete, duplicate and excess stock flags</li></ul></article>
+   <article class="service"><div class="index">03 / CONTROL</div><h3>Stores Security & Accountability</h3><p>Assess how stock is accessed and how every movement is made visible and accountable.</p><ul><li>Authorised access and issue controls</li><li>Out-of-hours and emergency withdrawals</li><li>High-value and vulnerable items</li><li>Loss prevention and audit trails</li></ul></article>
+   <article class="service"><div class="index">04 / REVIEW</div><h3>SAP & ERP Process Review</h3><p>Understand how your existing system supports material management and where data or process weaknesses may sit.</p><ul><li>Material master data review</li><li>Planning and replenishment settings</li><li>Stock status and movement processes</li><li>Findings prepared for authorised specialists</li></ul></article>
+   <article class="service"><div class="index">05 / IMPROVE</div><h3>Procedures & Implementation Support</h3><p>Turn findings into usable working practices that suit the operation—not paperwork that gets ignored.</p><ul><li>Clear stores procedures</li><li>Issue, return and count routines</li><li>Staff guidance and accountability</li><li>Agreed actions and follow-up checks</li></ul></article>
+   <article class="service"><div class="index">06 / SUSTAIN</div><h3>Ongoing Control Reviews</h3><p>Help maintain the improvements with scheduled checks against agreed measures and priorities.</p><ul><li>Repeat stock accuracy checks</li><li>Exception and discrepancy review</li><li>Critical stock monitoring</li><li>Practical improvement tracking</li></ul></article>
+  </div>
+ </div>
+</section>
+<section id="audit">
+ <div class="wrap audit">
+  <div>
+   <div class="kicker">What gets examined</div><h2>Not just the stock count. <span>The controls behind it.</span></h2>
+   <p class="lead">Product codes and quantities are only the starting point. The review considers whether the information is meaningful, whether settings are sensible and whether the real-world process is followed.</p>
+   <div class="audit-list"><div class="audit-item">Material master data</div><div class="audit-item">Reorder points</div><div class="audit-item">Safety stock levels</div><div class="audit-item">Supplier lead times</div><div class="audit-item">Critical spare parts</div><div class="audit-item">Stock status and ageing</div><div class="audit-item">Unrecorded movements</div><div class="audit-item">Access and issue controls</div></div>
+  </div>
+  <aside class="callout"><h3>The outcome: a decision-ready action plan.</h3><p>We document what was reviewed, what evidence was available, which issues need attention and what should happen next.</p><p>Recommendations are prioritised by operational impact, stock risk and practical effort—not just by how easy they are to write down.</p><div class="note"><strong>Clear boundaries:</strong> We do not change live ERP records or SAP configuration without the required client authorisation, access, technical competence and agreed implementation scope.</div></aside>
+ </div>
+</section>
+<section class="soft" id="systems">
+ <div class="wrap systems">
+  <div><div class="kicker">Your existing systems</div><h2>Improve what you already use. <span>Don't start with replacement.</span></h2><p class="lead">Many businesses already rely on SAP or another ERP platform. The first job is to understand the current setup and identify realistic improvements without disrupting day-to-day operations.</p></div>
+  <div class="system-points">
+   <div class="system-point"><span class="tick">✓</span><div><strong>Work from authorised information</strong><small>Reviews can begin with suitable reports or approved data exports; access is agreed with the business.</small></div></div>
+   <div class="system-point"><span class="tick">✓</span><div><strong>Assess configuration and process questions</strong><small>Flag material, planning and workflow settings that need validation by a suitably qualified SAP/ERP specialist.</small></div></div>
+   <div class="system-point"><span class="tick">✓</span><div><strong>Keep implementation tightly scoped</strong><small>Any system changes or integration are separately assessed for permissions, security, compatibility and technical delivery.</small></div></div>
+   <div class="system-point"><span class="tick">✓</span><div><strong>Focus on a faster, controlled outcome</strong><small>Agree priorities, evidence, deliverables and timescales before work begins. No open-ended consultancy by default.</small></div></div>
+  </div>
+ </div>
+</section>
+<section id="approach">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">A straightforward engagement</div><h2>Understand. Prioritise. <span>Improve.</span></h2><p class="lead">A defined piece of work with a clear start, finish and set of deliverables.</p></div>
+  <div class="steps">
+   <article class="step"><h3>Initial discussion</h3><p>Understand the operation, scale of inventory, systems in use and the issues you want investigated.</p></article>
+   <article class="step"><h3>Review & findings</h3><p>Agree the information and site access required, carry out the review and validate observations with the right people.</p></article>
+   <article class="step"><h3>Action plan</h3><p>Present practical recommendations, priorities, responsibilities and a separately agreed scope for any follow-on work.</p></article>
+  </div>
+ </div>
+</section>
+<section class="soft" id="pricing">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Straightforward commercial terms</div><h2>Professional support, <span>clearly scoped.</span></h2><p class="lead">Indicative starting prices. Final quotations depend on inventory scale, site complexity, locations and the agreed deliverables.</p></div>
+  <div class="pricing-grid">
+   <article class="price-card"><div class="tag">01 · Diagnose</div><h3>Stock Control Assessment</h3><p>Structured review of stores, stock accuracy, goods-in, issuing, replenishment and current procedures. Includes findings and a prioritised action plan.</p><div class="price">From £350</div></article>
+   <article class="price-card featured"><div class="tag">02 · Improve</div><h3>Improvement Project</h3><p>Practical support to introduce agreed controls, records, reporting and staff procedures. Larger or multi-site work is separately scoped.</p><div class="price">From £1,500</div></article>
+   <article class="price-card"><div class="tag">03 · Maintain</div><h3>Ongoing Business Support</h3><p>Scheduled reviews, performance checks and follow-up actions to help keep agreed stock-control improvements working.</p><div class="price">From £299<small> / month</small></div></article>
+  </div>
+  <p class="fineprint">Travel outside the agreed service area, specialist SAP/ERP consultancy, software configuration, integrations, data migration and bespoke development are separately scoped and quoted. No technical change is promised before feasibility and authorisation are confirmed.</p>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap contact-layout">
+  <div class="contact-copy"><div class="kicker">Start a conversation</div><h2>Let's get a clearer picture of your <span>stock control.</span></h2><p>Tell us a little about your business, your stores and the issues you want to get under control. We'll use that information to arrange an initial discussion and establish whether an assessment is the right starting point.</p><div class="contact-points"><span>UK engineering and manufacturing businesses</span><span>Existing SAP, ERP and stock systems</span><span>Site-based and multi-location operations</span><span>No obligation to proceed beyond the discussion</span></div></div>
+  <form class="contact-form" id="enquiry-form" action="https://formsubmit.co/stockcontrolautopilot@gmail.com" method="POST">
+   <input type="hidden" name="_next" value="https://stock-control-autopilot.onrender.com/thanks.html">
+   <input type="hidden" name="_subject" value="New Stock Control Autopilot website enquiry">
+   <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+   <div class="form-grid">
+    <div class="field"><label for="customer-name">Your name *</label><input id="customer-name" name="name" type="text" autocomplete="name" required placeholder="Your name"></div>
+    <div class="field"><label for="company">Company *</label><input id="company" name="company" type="text" autocomplete="organization" required placeholder="Business name"></div>
+    <div class="field"><label for="customer-email">Email address *</label><input id="customer-email" name="email" type="email" autocomplete="email" required placeholder="you@company.co.uk"></div>
+    <div class="field"><label for="phone">Phone number (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Best contact number"></div>
+   </div>
+   <div class="field"><label for="help-type">What would you like help with? *</label><select id="help-type" name="help_needed" required><option value="">Please choose</option><option>Stock Control Audit</option><option>Inventory Data & Replenishment Review</option><option>Stores Security & Accountability</option><option>SAP / ERP Process Review</option><option>Procedures & Implementation Support</option><option>Ongoing Control Reviews</option><option>Not sure yet — I'd like to discuss it</option></select></div>
+   <div class="field"><label for="message">Tell us about your operation and the challenge *</label><textarea id="message" name="message" required placeholder="For example: approximate number of stock lines, number of stores or sites, system in use, or the stock-control issue you want reviewed. Please don't include confidential information."></textarea></div>
+   <button class="btn" id="send-enquiry" type="submit">Send business enquiry ↗</button>
+   <p class="form-note">Your details will only be used to respond to this enquiry. Please do not include passwords, access credentials or confidential business data.</p>
+   <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
 </main>
-<script>
-  </script>
-<footer><div class="wrap">© 2026 Stock Control Autopilot · Stock control consultancy and implementation across the UK</div></footer>
+<footer><div class="wrap footer-row"><strong>STOCK CONTROL AUTOPILOT</strong><span>Independent stock control reviews & inventory improvement · UK-wide</span><span>© 2026 Stock Control Autopilot</span></div></footer>
 </body>
 </html>
