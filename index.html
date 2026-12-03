@@ -165,22 +165,37 @@
     const status = document.getElementById('form-status');
     const data = Object.fromEntries(new FormData(enquiryForm).entries());
     if (data._honey) return;
+
     button.disabled = true;
     button.textContent = 'Sending…';
     status.textContent = 'Sending your enquiry securely…';
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 20000);
+
     try {
       const response = await fetch('https://formsubmit.co/ajax/b40a47689b5f0cca7dfa9a17684a7eae', {
         method: 'POST',
         headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify(data)
+        body: JSON.stringify(data),
+        signal: controller.signal
       });
       const result = await response.json();
-      if (String(result.success) !== 'true') throw new Error(result.message || 'The form could not be sent.');
+
+      if (String(result.success) !== 'true') {
+        throw new Error(result.message || 'The form could not be sent.');
+      }
+
       enquiryForm.reset();
       status.textContent = 'Thank you — your enquiry has been sent. We’ll be in touch.';
     } catch (error) {
-      status.textContent = 'Sorry, the enquiry could not be sent just now. Please try again in a moment.';
+      if (error.name === 'AbortError') {
+        status.textContent = 'This is taking longer than expected. Please check your inbox before trying again, as your enquiry may already have arrived.';
+      } else {
+        status.textContent = 'We could not confirm that your enquiry was sent. Please check your inbox before trying again, or contact us another way.';
+      }
     } finally {
+      clearTimeout(timeout);
       button.disabled = false;
       button.textContent = 'Send enquiry';
     }
