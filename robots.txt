@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stock-control-autopilot.onrender.com/sitemap.xml
