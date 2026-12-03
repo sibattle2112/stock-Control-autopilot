@@ -129,7 +129,8 @@
       <h2>Let's talk about your stock control.</h2>
       <p>If you're a small manufacturer, engineering firm, fabrication business or workshop, start with a conversation about how materials are currently received, stored and issued.</p>
       <p class="lead">Tell us a little about your business and what you'd like to improve. We'll get back to you to discuss the next step.</p>
-      <form class="contact-form" id="enquiry-form">
+      <form class="contact-form" id="enquiry-form" action="https://formsubmit.co/b40a47689b5f0cca7dfa9a17684a7eae" method="POST">
+        <input type="hidden" name="_next" value="https://stock-control-autopilot.onrender.com/thanks.html">
         <input type="hidden" name="_subject" value="New Stock Control Autopilot website enquiry">
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
         <div class="form-grid">
@@ -158,49 +159,7 @@
   </section>
 </main>
 <script>
-  const enquiryForm = document.getElementById('enquiry-form');
-  enquiryForm.addEventListener('submit', async function(event) {
-    event.preventDefault();
-    const button = document.getElementById('send-enquiry');
-    const status = document.getElementById('form-status');
-    const data = Object.fromEntries(new FormData(enquiryForm).entries());
-    if (data._honey) return;
-
-    button.disabled = true;
-    button.textContent = 'Sending…';
-    status.textContent = 'Sending your enquiry securely…';
-
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 20000);
-
-    try {
-      const response = await fetch('https://formsubmit.co/ajax/b40a47689b5f0cca7dfa9a17684a7eae', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify(data),
-        signal: controller.signal
-      });
-      const result = await response.json();
-
-      if (String(result.success) !== 'true') {
-        throw new Error(result.message || 'The form could not be sent.');
-      }
-
-      enquiryForm.reset();
-      status.textContent = 'Thank you — your enquiry has been sent. We’ll be in touch.';
-    } catch (error) {
-      if (error.name === 'AbortError') {
-        status.textContent = 'This is taking longer than expected. Please check your inbox before trying again, as your enquiry may already have arrived.';
-      } else {
-        status.textContent = 'We could not confirm that your enquiry was sent. Please check your inbox before trying again, or contact us another way.';
-      }
-    } finally {
-      clearTimeout(timeout);
-      button.disabled = false;
-      button.textContent = 'Send enquiry';
-    }
-  });
-</script>
+  </script>
 <footer><div class="wrap">© 2026 Stock Control Autopilot · Practical stock and materials management support</div></footer>
 </body>
 </html>
